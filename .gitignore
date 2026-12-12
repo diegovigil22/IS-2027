@@ -10,3 +10,7 @@ __pycache__/
 # Práctica 5: contenido multimedia de Wowza
 /P5/wowza/content/*
 !/P5/wowza/content/.vacio
+
+# Práctica 6: datos del servidor y claves privadas
+/P6/prosody/data/
+/P6/prosody/etc/prosody/certs/*.key
