@@ -2,3 +2,7 @@
 /P2/P2_2/basedatos/
 /P2/P2_2/amigos/instance/
 __pycache__/
+
+# Excluir los vídeos, pero conservar las páginas HTML
+/P5/html/video5/*
+!/P5/html/video5/*.html
