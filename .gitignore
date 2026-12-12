@@ -6,3 +6,7 @@ __pycache__/
 # Excluir los vídeos, pero conservar las páginas HTML
 /P5/html/video5/*
 !/P5/html/video5/*.html
+
+# Práctica 5: contenido multimedia de Wowza
+/P5/wowza/content/*
+!/P5/wowza/content/.vacio

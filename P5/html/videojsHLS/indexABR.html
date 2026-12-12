@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>HLS con ABR con Video.js</title>
+
+    <link href="https://vjs.zencdn.net/7.21.7/video-js.css"
+          rel="stylesheet">
+</head>
+<body>
+    <h1>HLS con ABR con Video.js</h1>
+
+    <video id="my-video"
+           class="video-js vjs-default-skin"
+           controls
+           preload="none"
+           width="640"
+           height="360">
+    </video>
+
+    <script src="https://vjs.zencdn.net/7.21.7/video.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/videojs-contrib-quality-levels@2.0.7/dist/videojs-contrib-quality-levels.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/videojs-hls-quality-selector@1.1.4/dist/videojs-hls-quality-selector.min.js"></script>
+
+    <script>
+        // Dar prioridad al motor HLS de Video.js.
+        videojs.getTech('Html5').registerSourceHandler(
+            videojs.VhsSourceHandler, 0
+        );
+
+        var player = videojs('my-video', {
+            html5: {
+                vhs: {
+                    overrideNative: true
+                },
+                nativeAudioTracks: false,
+                nativeVideoTracks: false
+            }
+        });
+
+        player.ready(function () {
+            player.src({
+                src: 'http://192.168.1.40:1935/abr/smil:conejo.smil/playlist.m3u8',
+                type: 'application/x-mpegURL'
+            });
+
+            player.hlsQualitySelector({
+                displayCurrentQuality: true
+            });
+        });
+    </script>
+</body>
+</html>
