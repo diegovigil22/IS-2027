@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Converter</string>
+    <string name="button_to_dollars">To Dollars</string>
+    <string name="button_to_euros">To Euros</string>
+    <string name="euro_symbol">€</string>
+    <string name="dollar_symbol">$</string>
+    <string name="exchange_rate_loading">Obteniendo cambio…</string>
+    <string name="exchange_rate_initial">Cambio inicial: 1 € = %1$s USD (pendiente de descarga)</string>
+    <string name="exchange_rate_current">Cambio: 1 € = %1$s USD\nFecha de los datos: %2$s</string>
+</resources>
